@@ -176,9 +176,9 @@ const ENTRY_POINTS: EntryPoint[] = [
 	{
 		key: "main",
 		title: "Main site",
-		badge: "Free trial",
+		badge: "Everything in one place",
 		description:
-			"The full WASBOT site. People sign up and get a 7-day free trial, no card needed. Best for cold audiences who are hearing about WASBOT for the first time.",
+			"The full WASBOT site: every feature, the plans and the FAQ. Best for cold audiences who are hearing about WASBOT for the first time.",
 		path: "/",
 	},
 	{
@@ -186,7 +186,7 @@ const ENTRY_POINTS: EntryPoint[] = [
 		title: "Sales page",
 		badge: "Straight to paid",
 		description:
-			"A direct sales page with no free trial — it sells the subscription on the spot. Best for warm audiences who already trust you and are ready to buy.",
+			"A direct sales page that sells the subscription on the spot. Best for warm audiences who already trust you and are ready to buy.",
 		path: "/start",
 	},
 	{
@@ -218,17 +218,17 @@ const buildCaptions = (link: string) => [
 	{
 		label: "Status caption",
 		hint: "Pair it with any video from the Videos tab.",
-		text: `I no dey post status by hand again. WASBOT posts my status and group adverts for me, even when my phone is off. Free for 7 days, no card needed: ${link}`,
+		text: `I no dey post status by hand again. WASBOT posts my status and group adverts for me, even when my phone is off. Check it out: ${link}`,
 	},
 	{
 		label: "Group post",
 		hint: "For seller and vendor groups.",
-		text: `If you sell on WhatsApp, check this out. Schedule your status, post to all your groups at once, auto-reply your DMs, and see who actually views your status. It's called WASBOT. 7-day free trial: ${link}`,
+		text: `If you sell on WhatsApp, check this out. Schedule your status, post to all your groups at once, auto-reply your DMs, and see who actually views your status. It's called WASBOT: ${link}`,
 	},
 	{
 		label: "DM reply",
 		hint: "For when someone asks how you post like this.",
-		text: `It's called WASBOT. It posts my status and group adverts automatically from the cloud, so my phone can even be off. You can try it free for 7 days: ${link}`,
+		text: `It's called WASBOT. It posts my status and group adverts automatically from the cloud, so my phone can even be off. Here's the link: ${link}`,
 	},
 ];
 
