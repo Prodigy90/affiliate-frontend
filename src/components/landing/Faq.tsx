@@ -37,7 +37,7 @@ const FAQS: FaqItem[] = [
     id: "tracking",
     question: "How do I track signups?",
     answer:
-      "Your dashboard shows every click, signup, and paid conversion in real time. You'll see when someone signed up via your link, when they upgraded from trial, and when each commission is due.",
+      "Your dashboard shows every click, signup, and paid conversion in real time. You'll see when someone signed up via your link, when they paid, and when each commission is due.",
   },
   {
     id: "analytics",

@@ -13,7 +13,7 @@ const TIERS: Tier[] = [
     name: "Basic",
     monthly: 8000,
     perReferral: 9600,
-    blurb: "Solo operators picking up the trial.",
+    blurb: "Solo sellers getting started.",
   },
   {
     name: "Premium",
