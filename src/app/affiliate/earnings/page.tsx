@@ -37,6 +37,18 @@ type PayoutFormValues = z.infer<typeof payoutSchema>;
 
 type HistoryTab = "commissions" | "payouts";
 
+// One-off products (the class ticket) carry no interval, and their plan name
+// is the product name: skip empty and repeated parts instead of rendering
+// "Name ·  · #ref".
+function commissionDetail(c: Commission): string {
+	const parts = [
+		c.plan_name && c.plan_name !== c.product.name ? c.plan_name : "",
+		c.subscription_interval,
+		`#${c.transaction_id}`,
+	];
+	return parts.filter((p) => p.trim() !== "").join(" · ");
+}
+
 function CommissionRow({ c }: { c: Commission }) {
 	return (
 		<li className="px-4 py-2.5">
@@ -46,7 +58,7 @@ function CommissionRow({ c }: { c: Commission }) {
 						{c.product.name}
 					</p>
 					<p className="mt-0.5 truncate text-[11px] text-slate-500">
-						{c.plan_name} · {c.subscription_interval} · #{c.transaction_id}
+						{commissionDetail(c)}
 					</p>
 				</div>
 				<div className="shrink-0 text-right">
